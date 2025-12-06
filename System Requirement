@@ -1,0 +1,50 @@
+### System Requirements
+
+- **Python Version:** 3.11 or higher
+- **Operating System:** Windows, macOS, or Linux
+
+
+### Step 1: Development Environment Setup
+
+1. **Install Python 3.11+** from [python.org](https://python.org)
+2. **Install VS Code** from [code.visualstudio.com](https://code.visualstudio.com)
+3. **Create Project Directory:**
+
+```bash
+mkdir text-to-sql-agent
+cd text-to-sql-agent
+```
+
+### Step 2: Virtual Environment Creation
+
+```bash
+# Create virtual environment
+python -m venv venv
+
+# Activate virtual environment
+# On Windows:
+venv\Scripts\activate
+# On macOS/Linux:
+source venv/bin/activate
+```
+
+**Verification:** Your command prompt should now show `(venv)` prefix.
+
+### Step 3: Package Installation
+
+```bash
+pip install -U langchain langchain-community langchain-core SQLAlchemy pydantic faiss-cpu tiktoken pandas streamlit gradio python-dotenv ollama sentence-transformers
+```
+
+**Verification:** Run `pip list` and confirm all packages are installed.
+
+### Step 4: Ollama Setup
+
+1. **Download and Install Ollama:**
+   - Visit [https://ollama.com/download](https://ollama.com/download)
+   - Follow platform-specific installation instructions
+   - Verify installation: `ollama --version`
+
+2. **Pull a Language Model:** -> I have used llama3
+
+   **Verification:** Run `ollama list` to see installed models.
